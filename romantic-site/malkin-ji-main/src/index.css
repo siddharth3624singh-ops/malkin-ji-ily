@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --font-caveat: "Caveat", cursive;
+  --font-indie: "Indie Flower", cursive;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  overflow: hidden;
+}
